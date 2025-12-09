@@ -1,0 +1,25 @@
+"UserCredential(
+additionalUserInfo: AdditionalUserInfo(
+isNewUser: true,
+ profile: {},
+  providerId: password,
+   username: null, 
+   authorizationCode: null), 
+   credential: null, 
+   user: User(displayName: null, 
+   email: erastusmunya2022@gmail.com, 
+   isEmailVerified: false, 
+   isAnonymous: false,
+    metadata: UserMetadata(
+    creationTime: 2025-12-08 21:26:13.967Z,
+     lastSignInTime: 2025-12-08 21:26:13.967Z), 
+     phoneNumber: null, photoURL: null, providerData,
+      [UserInfo(displayName: null, 
+      email: erastusmunya2022@gmail.com,
+       phoneNumber: null, 
+       photoURL: null, 
+       providerId: password, 
+       uid: erastusmunya2022@gmail.com)],
+        refreshToken: AMf-vBwGLGaGg4N266I-fTry5sji0g8W6RABn7ZjK7dGoSI8btX4cQec7mRZvBtnqbitzIZk43yMCIbVRFB6A9dJC0wV2ZWZYE1VGL9lhO8is35dyhTIP9-QJxZxY5eaz9oaXprskZdi56GcI3dzKEiXRHzB5YDpS6Io4rk0JQaL_TeMWRMTdLyMpzCFisM7Hk3R9XVTEEcdppO-VyNJEpCvaN-PMYvkbbUM1gYR-q_9aefiPv_0E6w,
+         tenantId: null,
+          uid: T1IizTzLwbUVYn731voxetmI9w83))"
